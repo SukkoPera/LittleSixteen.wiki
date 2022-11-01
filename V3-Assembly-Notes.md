@@ -75,14 +75,14 @@ You are strongly recommended to use a new C64 power supply, being able to provid
 *[Development Blog Link](https://hackaday.io/project/182543/log/202320-she-wants-to-see-with-your-eyes)*
 
 For the power switch, there are a number of parts you can use:
-Salecom T80-R (R8011L/R8012L), for sale on [RetroTech](http://www.demand.nu/retrotech/r8017l-r21.html) and eBay; near perfect match (I just bought some).
+* Salecom T80-R (R8011L/R8012L), for sale on [RetroTech](http://www.demand.nu/retrotech/r8017l-r21.html) and eBay; near perfect match.
 * Sky KS-SP-222A, for sale on eBay (may be listed as KSSP-222A).
 * C&K 7201J50V5QE2 (silver contacts) or -SE2 (silver with tin contacts); these would be a special order since nobody stocks them. Turns out, the gold contacts are not rated for the amperage used by the C64 so couldn't be used. [7201=DPDT switch, J50=the correct cap for C64, V5=the thin pin support mounts, Q for silver or S for silver with tin, E=epoxy sealed, 2=black cap. Info based on datasheets]
 * C&K E201J50V5QE2 or -SE2 with the same part number coding used above. These would also be a special order as nobody stocks the switches with the thin pin support mounts. Everything anybody stocks has thicker standoff brackets on the bottom that would misalign the switch cap with the hole on the C64 or 1541-II or 1581.
 * NKK M2022TXW41-FA or -DA [M20=switch series, 2=DPDT, 2=on/on, TX=narrow frame for small actuator, W=silver contacts, 41=right angle vertical mounting, F=.450" wide rocker {rocker model # AT4150} (D for .365" wide rocker, but it's .169" {4.3mm} taller and might not fit the opening on the side of the computer or disk drive case), A=black cap. Info based on datasheet.] NOTE: This switch may have the raised bracket on the bottom rather than the thin mounting pins. If it's the bracket, that would have to be cut off before mounting on the C64. If anybody has bought one of these switches, please let us know.
 * There are also similar switches on AliExpress. These would work but are somewhat shorter and you won't be able to toggle the switch fully.
 
-*(Taken from [this post by Lemon64 Forum user Skyfox](https://www.lemon64.com/forum/viewtopic.php?p=906601&sid=8e1d17dc4415d2aa4a33ed11d9f7913d).
+*(Taken from [this post by Lemon64 Forum user Skyfox](https://www.lemon64.com/forum/viewtopic.php?p=906601&sid=8e1d17dc4415d2aa4a33ed11d9f7913d).)*
 
 ## Reset Button
 The replacement of the joystick/power connectors forced the removal the reset button. This is still available on the JP11 a pin header though, so that a switch can still be connected and placed somewhere (maybe in the former RF-connector slot), or left hanging through the cartridge slot (Please do NOT drill any holes in your case!). Maybe it could be that could be fit in the top section of a newly-designed 3D-printable side bracket replacement, where there seems to be some space available.
