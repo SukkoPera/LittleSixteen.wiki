@@ -19,8 +19,8 @@ Commodore didn't care much for ESD protection on the C16. They started retrofitt
 ## ROMs
 *[Development Blog Link](https://hackaday.io/project/182543/log/201592-going-all-in-one)*
 
-* If you plan to install two separate KERNAL (U3) and BASIC (U4) ROMs, do not install U90 and put a blob of solder on the **left and center pads** of each of JP5/6/7. Note that the ROM pinout is directly compatible with W27C512 EEPROMs, just replicate the image as much as necessary to fill the ROM.
-* Alternatively, you can put all ROM images into a single W27C512 EEPROM, which will save a bit of power and allow you to have the Plus/4 Function ROMs in your machine. In this case install a 74LS08 at U90, put a blob of solder on the **right and center pads** of each of JP5/6/7 and only install a single EEPROM at U4 with the images in the following order:
+* If you plan to install two separate KERNAL (U3) and BASIC (U4) ROMs, do not install U90 (C41 can be skipped, too) and put a blob of solder on the **left and center pads** of each of JP5/6/7. Note that the ROM pinout is directly compatible with W27C512 EEPROMs, just replicate the image as much as necessary to fill the ROM.
+* Alternatively, you can put all ROM images into a single W27C512 EEPROM, which will save a bit of power and allow you to have the Plus/4 Function ROMs in your machine. In this case install a 74LS08 at U90, a 100nF ceramic capacitor at C41 and put a blob of solder on the **right and center pads** of each of JP5/6/7 and only install a single EEPROM at U4 with the images in the following order:
 
 |#|Range      | Content         |
 |-|-----------|-----------------|
@@ -43,9 +43,16 @@ You can also go with 16 kB of internal RAM and then use [an external 64 kB expan
 
 The CPU can now either be an original 7501/8501 or even a 6510, thanks to [Andrew Challis's adapter](http://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/) being integrated on the board:
 * Use the bottom socket with an original MOS 7501/8501 and do not install D93 nor R93.
-* Use the top socket with a MOS 6510 and solder a 1n4148 diode at D93 and a 10k resistor at R93. Note that this solution comes at a compromise though:
+* Use the top socket with a MOS 6510 and solder a 1n4148 diode at D93 and a 10k resistor at R93. Note that this solution comes with a few compromises:
   * You will need to use [a KERNAL image modified by Andy](https://hackjunk.com/wp-content/uploads/2019/05/6510-kernals-c16-1.zip).
   * Disk fastloaders will not work.
   * The Datassette motor will spin whenever one of its keys is pressed, the computer will no longer be able to control it.
 
   I think these drawbacks are acceptable, as most fastloaders won't work anyway when using an SD2IEC which is what most people do these days, I guess, while the loss of tape control isn't much of an issue in itself. Make sure to send a small donation to Andy if you go this way.
+
+## PLA
+*[Development Blog Link](https://hackaday.io/project/182543/log/200796-play-for-today)*
+
+An original MOS 251641 PLA can be used in the outer socket at U16. In this case, leave R80 and D80-85 empty.
+
+Alternatively, it can be replaced with a GAL16V8 programmed with the equations from [Daniël Mantione's PLA16V8 project](https://www.freepascal.org/~daniel/c16pla/) installed in the inner socket. In this case, solder 1n4148 diodes at D80-85 and a 5.6k resistor at R80 (I'm pretty sure 4.7k, which is a more common value, will work just as well).
