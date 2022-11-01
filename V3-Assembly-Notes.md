@@ -52,6 +52,8 @@ The CPU can either be an original 7501/8501 or even a 6510, thanks to [Andrew Ch
 
   I think these drawbacks are acceptable, as most fastloaders won't work anyway when using an SD2IEC which is what most people do these days, I guess, while the loss of tape control isn't much of an issue in itself. Make sure to send a small donation to Andy if you go this way.
 
+[Here's another interesting alternative](https://github.com/monotech/MOS_CPU_Replacer), which would fit in the **bottom** socket.
+
 ## PLA
 *[Development Blog Link](https://hackaday.io/project/182543/log/200796-play-for-today)*
 
