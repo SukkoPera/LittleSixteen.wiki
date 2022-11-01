@@ -59,9 +59,6 @@ An original MOS 251641 PLA can be used in the outer socket at U16. In this case,
 
 Alternatively, it can be replaced with a GAL16V8 programmed with the equations from [Daniël Mantione's PLA16V8 project](https://www.freepascal.org/~daniel/c16pla/) installed in the inner socket. In this case, solder 1n4148 diodes at D80-85 and a 5.6k resistor at R80 (I'm pretty sure 4.7k, which is a more common value, will work just as well).
 
-## Joystick
-
-
 ## Keyboard
 The board is designed to accept an original C16 keyboard, C64/VIC20 ones won't work. If you need to tune the brightness of the LED, try different values at R14.
 
@@ -70,9 +67,9 @@ Note that while the footprint for U13 states that a 74LS245 can be used, it can'
 * [MOS 6529 SPI full equivalent by D. Mantione](https://www.sellmyretro.com/offer/details/43923)
 
 ## Power
-You are strongly recommended to use a new C64 power supply, being able to provide at least +5VDC@2A and 9VAC@10VAC. **Be careful with old VIC20/C64 ones**, those often have higher output voltages that will destroy whatever you plug them into.
-
 *[Development Blog Link](https://hackaday.io/project/182543/log/202320-she-wants-to-see-with-your-eyes)*
+
+You are strongly recommended to use a new C64 power supply, being able to provide at least +5VDC@2A and 9VAC@10VAC. **Be careful with old VIC20/C64 ones**, those often have higher output voltages that will destroy whatever you plug them into.
 
 For the power switch, there are a number of parts you can use:
 * Salecom T80-R (R8011L/R8012L), for sale on [RetroTech](http://www.demand.nu/retrotech/r8017l-r21.html) and eBay; near perfect match.
@@ -84,7 +81,9 @@ For the power switch, there are a number of parts you can use:
 
 *(Taken from [this post by Lemon64 Forum user Skyfox](https://www.lemon64.com/forum/viewtopic.php?p=906601&sid=8e1d17dc4415d2aa4a33ed11d9f7913d).)*
 
-## Joystick ports
+## Joystick Ports
+*[Development Blog Link](https://hackaday.io/project/182543/log/200451-my-joysticks)*
+
 The DB-9/DE-9 joystick ports have a standard Atari pinout, which is substantially the same as the C64 and Amiga. They also have a "fixed" ground, allowing the use of "advanced" joysticks with autofire functionalities for instance, which require power from the machine.
 
 Sega MegaDrive controllers can be used, too. They expect to be powered from pin 5 though, which is normally unconnected. You can bring power to those pins by closing JP9 for Port 1 and JP10 for Port 2. Be careful though, as other joysticks/mice can short that pin to ground upon the press of a button. R91/92 will protect your power supply in that case but you'd better not rely on them.
@@ -95,6 +94,8 @@ The Commodore 1350 mouse is NOT supported, nor are analog joysticks or Paddles. 
 The replacement of the joystick/power connectors forced the removal the reset button. This is still available on the JP11 a pin header though, so that a switch can still be connected and placed somewhere (maybe in the former RF-connector slot), or left hanging through the cartridge slot (Please do NOT drill any holes in your case!). Maybe it could be that could be fit in the top section of a newly-designed 3D-printable side bracket replacement, where there seems to be some space available.
 
 ## RF Modulator
+*[Development Blog Link](https://hackaday.io/project/182543/log/201591-modulate-yourself)*
+
 The RF modulator was removed and replaced with a [circuit](https://github.com/mbarszcz-pcb/c64-rf-modulator-replacement) that can provide either Luma+Chroma (say S-Video) or Composite Video.
 
 That circuit had some trim pots that can be used to adjust the luma and chroma levels. If you don't want to do so, install a 56R resistor at R84 and a 150R resistor at R87, do not install RV1 nor RV2 an short JP81 and JP82 on the back of the board.
