@@ -37,3 +37,15 @@ Your machine can either have 16 or 64 kB of internal RAM. For the former use 441
 *[Development Blog Link](https://hackaday.io/project/182543/log/201039-in-your-memory)*
 
 You can also go with 16 kB of internal RAM and then use [an external 64 kB expansion](https://github.com/SukkoPera/OpenC16RamExpansion): if pin Z on the Expansion connector is grounded, the internal RAM will be disabled. If for any reason you don't want this, cut jumper JP8 open on the back of the board.
+
+## CPU
+*[Development Blog Link](https://hackaday.io/project/182543/log/200630-cpu)*
+
+The CPU can now either be an original 7501/8501 or even a 6510, thanks to [Andrew Challis's adapter](http://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/) being integrated on the board:
+* Use the bottom socket with an original MOS 7501/8501 and do not install D93 nor R93.
+* Use the top socket with a MOS 6510 and solder a 1n4148 diode at D93 and a 10k resistor at R93. Note that this solution comes at a compromise though:
+  * You will need to use [a KERNAL image modified by Andy](https://hackjunk.com/wp-content/uploads/2019/05/6510-kernals-c16-1.zip).
+  * Disk fastloaders will not work.
+  * The Datassette motor will spin whenever one of its keys is pressed, the computer will no longer be able to control it.
+
+  I think these drawbacks are acceptable, as most fastloaders won't work anyway when using an SD2IEC which is what most people do these days, I guess, while the loss of tape control isn't much of an issue in itself. Make sure to send a small donation to Andy if you go this way.
