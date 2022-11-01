@@ -2,10 +2,12 @@ If you decide to assemble a V3 board, there are a few things you should be aware
 
 ## General
 * Wherever you should use a 74LSxxx IC, you can replace it with a 74**HCT**xxx. This is actually recommended as it will save some power. Other variants might be compatible, but they haven't been tested. Do NOT use 74**HC**xxx.
+* The board is designed to fit into a C64C-style case, which [you can buy new](https://icomp.de/shop-icomp/en/shop/product/c64c-case.html) in a number of different colors: I'd recommend *Retro Black*, of course! Note: no endorsement from/for iComp, this is just a practical matter.
 
 ## Errata
 * D12 **MUST** be installed backwards (i.e.: cathode towards the round pad).
 * R96 **MUST NOT** be installed.
+* The silkscreen indications for U5/6 and U13 contain errors, see below.
 
 ## ESD Protection
 *[Development Blog Link](https://hackaday.io/project/182543/log/201593-electricity-in-the-sky-with-diamonds)*
@@ -56,3 +58,10 @@ The CPU can now either be an original 7501/8501 or even a 6510, thanks to [Andre
 An original MOS 251641 PLA can be used in the outer socket at U16. In this case, leave R80 and D80-85 empty.
 
 Alternatively, it can be replaced with a GAL16V8 programmed with the equations from [Daniël Mantione's PLA16V8 project](https://www.freepascal.org/~daniel/c16pla/) installed in the inner socket. In this case, solder 1n4148 diodes at D80-85 and a 5.6k resistor at R80 (I'm pretty sure 4.7k, which is a more common value, will work just as well).
+
+## Keyboard
+The board is designed to accept an original C16 keyboard, C64/VIC20 ones won't work. If you need to tune the brightness of the LED, try different values at R14.
+
+Note that while the footprint for U13 states that a 74LS245 can be used, it can't. If you don't have one, have a look at these:
+* [Single Port Interface for Commodore 16 by Kinmami](https://www.pcbway.com/project/shareproject/Single_Port_Interface_for_Commodore_C16_keyboard_MOS_6529B_replacement_09a105c6.html)
+* [MOS 6529 SPI full equivalent by D. Mantione](https://www.sellmyretro.com/offer/details/43923)
