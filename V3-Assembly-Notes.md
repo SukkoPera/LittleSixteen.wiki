@@ -59,9 +59,30 @@ An original MOS 251641 PLA can be used in the outer socket at U16. In this case,
 
 Alternatively, it can be replaced with a GAL16V8 programmed with the equations from [Daniël Mantione's PLA16V8 project](https://www.freepascal.org/~daniel/c16pla/) installed in the inner socket. In this case, solder 1n4148 diodes at D80-85 and a 5.6k resistor at R80 (I'm pretty sure 4.7k, which is a more common value, will work just as well).
 
+## Joystick
+
+
 ## Keyboard
 The board is designed to accept an original C16 keyboard, C64/VIC20 ones won't work. If you need to tune the brightness of the LED, try different values at R14.
 
 Note that while the footprint for U13 states that a 74LS245 can be used, it can't. If you don't have one, have a look at these:
 * [Single Port Interface for Commodore 16 by Kinmami](https://www.pcbway.com/project/shareproject/Single_Port_Interface_for_Commodore_C16_keyboard_MOS_6529B_replacement_09a105c6.html)
 * [MOS 6529 SPI full equivalent by D. Mantione](https://www.sellmyretro.com/offer/details/43923)
+
+## Power
+You are strongly recommended to use a new C64 power supply, being able to provide at least +5VDC@2A and 9VAC@10VAC. **Be careful with old VIC20/C64 ones**, those often have higher output voltages that will destroy whatever you plug them into.
+
+*[Development Blog Link](https://hackaday.io/project/182543/log/202320-she-wants-to-see-with-your-eyes)*
+
+For the power switch, there are a number of parts you can use:
+Salecom T80-R (R8011L/R8012L), for sale on [RetroTech](http://www.demand.nu/retrotech/r8017l-r21.html) and eBay; near perfect match (I just bought some).
+* Sky KS-SP-222A, for sale on eBay (may be listed as KSSP-222A).
+* C&K 7201J50V5QE2 (silver contacts) or -SE2 (silver with tin contacts); these would be a special order since nobody stocks them. Turns out, the gold contacts are not rated for the amperage used by the C64 so couldn't be used. [7201=DPDT switch, J50=the correct cap for C64, V5=the thin pin support mounts, Q for silver or S for silver with tin, E=epoxy sealed, 2=black cap. Info based on datasheets]
+* C&K E201J50V5QE2 or -SE2 with the same part number coding used above. These would also be a special order as nobody stocks the switches with the thin pin support mounts. Everything anybody stocks has thicker standoff brackets on the bottom that would misalign the switch cap with the hole on the C64 or 1541-II or 1581.
+* NKK M2022TXW41-FA or -DA [M20=switch series, 2=DPDT, 2=on/on, TX=narrow frame for small actuator, W=silver contacts, 41=right angle vertical mounting, F=.450" wide rocker {rocker model # AT4150} (D for .365" wide rocker, but it's .169" {4.3mm} taller and might not fit the opening on the side of the computer or disk drive case), A=black cap. Info based on datasheet.] NOTE: This switch may have the raised bracket on the bottom rather than the thin mounting pins. If it's the bracket, that would have to be cut off before mounting on the C64. If anybody has bought one of these switches, please let us know.
+* There are also similar switches on AliExpress. These would work but are somewhat shorter and you won't be able to toggle the switch fully.
+
+*(Taken from [this post by Lemon64 Forum user Skyfox](https://www.lemon64.com/forum/viewtopic.php?p=906601&sid=8e1d17dc4415d2aa4a33ed11d9f7913d).
+
+## Reset Button
+The replacement of the joystick/power connectors forced the removal the reset button. This is still available on the JP11 a pin header though, so that a switch can still be connected and placed somewhere (maybe in the former RF-connector slot), or left hanging through the cartridge slot (Please do NOT drill any holes in your case!). Maybe it could be that could be fit in the top section of a newly-designed 3D-printable side bracket replacement, where there seems to be some space available.
