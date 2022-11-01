@@ -43,7 +43,7 @@ You can also go with 16 kB of internal RAM and then use [an external 64 kB expan
 ## CPU
 *[Development Blog Link](https://hackaday.io/project/182543/log/200630-cpu)*
 
-The CPU can now either be an original 7501/8501 or even a 6510, thanks to [Andrew Challis's adapter](http://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/) being integrated on the board:
+The CPU can either be an original 7501/8501 or even a 6510, thanks to [Andrew Challis's adapter](http://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/) being integrated on the board:
 * Use the bottom socket with an original MOS 7501/8501 and do not install D93 nor R93.
 * Use the top socket with a MOS 6510 and solder a 1n4148 diode at D93 and a 10k resistor at R93. Note that this solution comes with a few compromises:
   * You will need to use [a KERNAL image modified by Andy](https://hackjunk.com/wp-content/uploads/2019/05/6510-kernals-c16-1.zip).
@@ -84,5 +84,17 @@ For the power switch, there are a number of parts you can use:
 
 *(Taken from [this post by Lemon64 Forum user Skyfox](https://www.lemon64.com/forum/viewtopic.php?p=906601&sid=8e1d17dc4415d2aa4a33ed11d9f7913d).)*
 
+## Joystick ports
+The DB-9/DE-9 joystick ports have a standard Atari pinout, which is substantially the same as the C64 and Amiga. They also have a "fixed" ground, allowing the use of "advanced" joysticks with autofire functionalities for instance, which require power from the machine.
+
+Sega MegaDrive controllers can be used, too. They expect to be powered from pin 5 though, which is normally unconnected. You can bring power to those pins by closing JP9 for Port 1 and JP10 for Port 2. Be careful though, as other joysticks/mice can short that pin to ground upon the press of a button. R91/92 will protect your power supply in that case but you'd better not rely on them.
+
+The Commodore 1350 mouse is NOT supported, nor are analog joysticks or Paddles. [A SID Card](https://github.com/SukkoPera/ReSeed) can help with those.
+
 ## Reset Button
 The replacement of the joystick/power connectors forced the removal the reset button. This is still available on the JP11 a pin header though, so that a switch can still be connected and placed somewhere (maybe in the former RF-connector slot), or left hanging through the cartridge slot (Please do NOT drill any holes in your case!). Maybe it could be that could be fit in the top section of a newly-designed 3D-printable side bracket replacement, where there seems to be some space available.
+
+## RF Modulator
+The RF modulator was removed and replaced with a [circuit](https://github.com/mbarszcz-pcb/c64-rf-modulator-replacement) that can provide either Luma+Chroma (say S-Video) or Composite Video.
+
+That circuit had some trim pots that can be used to adjust the luma and chroma levels. If you don't want to do so, install a 56R resistor at R84 and a 150R resistor at R87, do not install RV1 nor RV2 an short JP81 and JP82 on the back of the board.
