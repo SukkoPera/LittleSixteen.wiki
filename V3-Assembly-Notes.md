@@ -2,6 +2,7 @@ If you decide to assemble a V3 board, there are a few things you should be aware
 
 ## General Notes
 * Wherever you should use a 74LSxxx IC, you can replace it with a 74**HCT**xxx. This is actually recommended as it will save some power. Other variants might be compatible, but they haven't been tested. Do NOT use 74**HC**xxx.
+* While Commodore used common-mode filters for the EMx components and ferrite beads for the FBx components, we built our prototypes using DSS1NB32A101Q91A everywhere: these filters give a better protection from EMI and RF noise than the ferrites but they also used to be more expensive, so Commodore only used them where essential, falling back to ferrites wherever possible. These days there doesn't seem to be any reasonable ferrite that is significantly cheaper, so using filters everywhere is probably the best option.
 * The board is designed to fit into a C64C-style case, which [you can buy new](https://icomp.de/shop-icomp/en/shop/product/c64c-case.html) in a number of different colors: I'd recommend *Retro Black*, of course! Note: no endorsement from/for iComp, this is just a practical matter.
 
 ## Errata
@@ -62,9 +63,11 @@ Sega MegaDrive controllers can be used, too. They expect to be powered from pin 
 The Commodore 1350 mouse is NOT supported, nor are analog joysticks or Paddles. [A SID Card](https://github.com/SukkoPera/ReSeed) can help with those.
 
 ## Keyboard
-The board is designed to accept an original C16 keyboard, C64/VIC20 ones won't work. If you need to tune the brightness of the LED, try different values at R14.
+The board is designed to accept an original C16 keyboard, C64/VIC20 ones can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
 
-Note that while the footprint for U13 states that a 74LS245 can be used, it can't. If you don't have one, have a look at these:
+If you need to tune the brightness of the LED, try different values at R14.
+
+Note that while the footprint for U13 states that a 74LS245 can be used, it can't. If you don't have a MOS 6529, take a look at these alternatives:
 * [Single Port Interface for Commodore 16 by Kinmami](https://www.pcbway.com/project/shareproject/Single_Port_Interface_for_Commodore_C16_keyboard_MOS_6529B_replacement_09a105c6.html)
 * [MOS 6529 SPI full equivalent by D. Mantione](https://www.sellmyretro.com/offer/details/43923)
 
