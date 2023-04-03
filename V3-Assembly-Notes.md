@@ -25,7 +25,7 @@ The CPU at U2 can either be an original 7501/8501 or even a 6510, thanks to [And
 [Here's another interesting alternative](https://github.com/monotech/MOS_CPU_Replacer), which would fit in the **bottom** socket, as it bears an 8501-compatible pinout.
 
 ## RAM
-*[Development Blog Link](https://hackaday.io/project/182543/log/201592-going-all-in-one)*
+*[Development Blog Link](https://hackaday.io/project/182543-littlesixteen-commodore-16-mainboard/log/200797-16-or-64-this-is-the-question)*
 
 Your machine can either have 16 or 64 kB of internal RAM. For the former use 4416 chips at U5/6, for the latter use 4464 chips (note that **the silkscreen is incorrect**!). In both cases, set jumpers JP3/4 accordingly. These jumpers can also force only 16 kB to be seen when you have installed 4464 chips, thus I'd really recommend going for these.
 
