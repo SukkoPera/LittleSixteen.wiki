@@ -27,7 +27,7 @@ The CPU at U2 can either be an original 7501/8501 or even a 6510, thanks to [And
 ## RAM
 *[Development Blog Link](https://hackaday.io/project/182543/log/201592-going-all-in-one)*
 
-Your machine can either have 16 or 64 kB of internal RAM. For the former use 4416 chips at U5/6, for the latter use 4464 chips (note that **the silkscreen is incorrect**!). In both cases, set jumpers JP4/5 accordingly. These jumpers can also force only 16 kB to be seen when you have installed 4464 chips, thus I'd really recommend going for these.
+Your machine can either have 16 or 64 kB of internal RAM. For the former use 4416 chips at U5/6, for the latter use 4464 chips (note that **the silkscreen is incorrect**!). In both cases, set jumpers JP3/4 accordingly. These jumpers can also force only 16 kB to be seen when you have installed 4464 chips, thus I'd really recommend going for these.
 
 *[Development Blog Link](https://hackaday.io/project/182543/log/201039-in-your-memory)*
 
