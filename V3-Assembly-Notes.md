@@ -8,7 +8,7 @@ If you decide to assemble a V3 board, there are a few things you should be aware
 ## Errata
 * D12 **MUST** be installed backwards (i.e.: cathode towards the round pad).
 * R96 **MUST NOT** be installed.
-* C15 **MUST* be **10 nF** rather than 10 pF.
+* C15 **MUST** be **10 nF** rather than 10 pF.
 * The silkscreen indications for U5/6 and U13 contain errors, see below.
 
 ## CPU
