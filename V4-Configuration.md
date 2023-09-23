@@ -95,10 +95,47 @@ For the power switch, there are a number of parts you can use:
 *(Reworked from [this post by Lemon64 Forum user Skyfox](https://www.lemon64.com/forum/viewtopic.php?p=906601&sid=8e1d17dc4415d2aa4a33ed11d9f7913d).)*
 
 ## SID
-TBD
+A 6581 or 8580 SID chip can be installed at U24 and will work just as if [an external SID card](https://github.com/SukkoPera/ReSeed) was plugged into the machine.
+
+**IMPORTANT:** Some components depend upon the model of the SID chip:
+
+### MOS 6581
+- C45, C46 = 470pF
+- R32 = 1k
+- **U7 = L7812: CAREFUL!**
+- JP14/RV4/R35 = Do not mount (If already mounted or changing SID, do not bother removing, just open JP14)
+
+### MOS 8580:
+- C45, C46 = 22nF
+- R32 = Do not mount
+- R35 = 180k
+- **U7 = L7809: CAREFUL!**
+- JP14 = Mount normally and close
+- RV4 = 1M
+
+### Volume
+- Use RV3 to tune the amount of SID sound that gets mixed with the TED sound to your liking.
+- If using an 8580, use RV4 to tune the volume of samples. 
 
 ## 3<sup>rd</sup> Joystick Port
-The Commodore 1350 mouse is NOT supported, nor are analog joysticks or Paddles. [A SID Card](https://github.com/SukkoPera/ReSeed) can help with those.
+If a SID chip is installed, a 3<sup>rd</sup> joystick port con be connected to CN14 by wiring a male DB9 port to a female IDC connector using a 9/10-wire cable. This is compatible with the joystick port available on SID cards and will support analog joysticks, paddles and the Commodore 1350 mouse. 
+
+Unfortunately there is no clear position for its installation, so my suggestion is to just leave it hanging out the case through the tape or user port holes.
+
+Strictly speaking, for the analog pins to work you should install 1.8 nF caps at C47/48 for MOS 6581 or 2.2 nF for MOS 8580. I did a lot of testing but have not come up with a final answer: at first it looked like using the proper caps would yield a somewhat "extended" usable range of the paddles (they would max out towards the actual end of the rotation), but then I started having strange problems with the X and Y pots conflicting with one another. I later realized that the problems could have been caused by oxidized contacts, so I'm really not sure what to recommend, but 3.9 nF should work decently in all cases.
 
 ## User Port
-TBD
+The onboard user port is 100% compatible with the Plus/4 user port. The ACIA can be addressed at $fd0x and the 6529 at $fd10.
+
+Just like on a Plus/4, the parallel part of the port is driven through a MOS 6529 installed in the top socket at U22. These days that IC is pretty hard to get hold of, so if you are "transplanting" an original C16 board, you can reuse the 6529 from the keyboard driver, switching that to a 74LS373. Otherwise, an alternative circuit based on a 74LS654 was designed by Daniël Mantione and integrated into the board.
+
+Depending on what you choose to use:
+- If you use an original MOS 6529: do NOT mount RP4.
+- If you use a 74LS654: mount RP4.
+
+There are various ICs that can be used as ACIA (U23):
+- Original MOS 6551 or 8551 will work but are hard to find.
+- The Western Design Center still produces the [W65C51S](https://www.westerndesigncenter.com/wdc/w65c51s-chip.php), which is based on the original MOS design and is fully compatible with it. There is also an -N model but its compatibility is uncertain at this stage.
+- Older similar chips recovered from older equipment, such as the Rockwell R6551(A)P, UMC UM6551(A), etc. can be found on Aliexpress, eBay, etc. easily and cheaply and should be perfectly compatible. Prefer models with an *A* in the part number. I did all my testing with an R6551P, by the way.
+
+Note that, just like on the original Plus/4, bit 2 of the parallel port is shared with the *Cassette Sense* signal: whenever a button on the Datassette is pressed, bit 2 will be forced low. Hence, if you need to use the parallel port in its full width, press Stop on the Datassette in order to make sure that all buttons are released. In alternative, the JP12 jumper can be opened in order to permanently disconnect the signal, but then you won't be able to use the Datassette from BASIC.
