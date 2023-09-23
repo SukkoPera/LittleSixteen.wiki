@@ -1,5 +1,5 @@
 ## Prerequisites
-- Read the [V4 Configuration] page, make sure you understand it and make your choices.
+- Read the [[V4 Configuration]] page, make sure you understand it and make your choices.
 
 ## First Steps
 - If you decided for real ESD filters, install U91-U95, it's much easier if you do it first thing.
