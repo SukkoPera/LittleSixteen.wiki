@@ -105,7 +105,7 @@ A 6581 or 8580 SID chip can be installed at U24 and will work just as if [an ext
 - **U7 = L7812: CAREFUL!**
 - JP14/RV4/R35 = Do not mount (If already mounted or changing SID, do not bother removing, just open JP14)
 
-### MOS 8580:
+### MOS 8580
 - C45, C46 = 22nF
 - R32 = Do not mount
 - R35 = 180k
