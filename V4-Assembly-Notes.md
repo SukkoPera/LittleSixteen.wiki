@@ -29,22 +29,7 @@
 
 ## SID
 - U21 and U25 should have already been added
-- Add all components in the "SID" box, taking care that:
-
-  If U24 == MOS 6581:
-    - C45, C46 = 470pF
-    - R32 = 1k
-    - **U7 = L7812: CAREFUL!**
-    - JP14/RV4/R35 = Do not mount (If already mounted or changing SID, do not bother removing, just open JP14)
-
-  Else if U24 == MOS 8580:
-    - C45, C46 = 22nF
-    - R32 = Do not mount
-    - R35 = 180k
-    - **U7 = L7809: CAREFUL!**
-    - JP14 = Mount normally and close
-    - RV4 = 1M
-
+- Add all components in the "SID" box (Again: **BE CAREFUL!**)
 - Use RV3 to tune the amount of SID sound that gets mixed with the TED sound to your liking.
 - If using an 8580, use RV4 to tune the volume of samples. 
 
