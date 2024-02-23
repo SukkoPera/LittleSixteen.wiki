@@ -82,7 +82,7 @@ Commodore didn't care much for ESD protection on the C16. They started retrofitt
 ## Power
 *[Development Blog Link](https://hackaday.io/project/182543/log/202320-she-wants-to-see-with-your-eyes)*
 
-You are strongly recommended to use a new C64 power supply, being able to provide at least +5VDC@2A and 9VAC@10VAC. **Be careful with old VIC20/C64 ones**, those often have higher output voltages that will destroy whatever you plug them into.
+You are strongly recommended to use a new C64 power supply, being able to provide at least +5VDC@2A and 9VAC@10VA. **Be careful with old VIC20/C64 ones**, those often have higher output voltages that will destroy whatever you plug them into.
 
 For the power switch, there are a number of parts you can use:
 * Salecom T80-R (R8011L/R8012L), for sale on [RetroTech](http://www.demand.nu/retrotech/r8017l-r21.html) and eBay; near perfect match.
@@ -127,7 +127,7 @@ Strictly speaking, for the analog pins to work you should install 1.8 nF caps at
 ## User Port
 The onboard user port is 100% compatible with the Plus/4 user port. The ACIA can be addressed at $fd0x and the 6529 at $fd10.
 
-Just like on a Plus/4, the parallel part of the port is driven through a MOS 6529 installed in the top socket at U22. These days that IC is pretty hard to get hold of, so if you are "transplanting" an original C16 board, you can reuse the 6529 from the keyboard driver, switching that to a 74LS373. Otherwise, an alternative circuit based on a 74LS654 was designed by Daniël Mantione and integrated into the board.
+Just like on a Plus/4, the parallel part of the port is driven through a MOS 6529 installed in the top socket at U22. These days that IC is pretty hard to get hold of, so if you are "transplanting" an original C16 board, you can reuse the 6529 from the keyboard driver, switching that to a 74LS273. Otherwise, an alternative circuit based on a 74LS654 was designed by Daniël Mantione and integrated into the board.
 
 Depending on what you choose to use:
 - If you use an original MOS 6529: do NOT mount RP4.
