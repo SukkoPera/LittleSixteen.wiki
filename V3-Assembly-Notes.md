@@ -3,7 +3,11 @@ If you decide to assemble a V3 board, there are a few things you should be aware
 ## General Notes
 * Wherever you should use a 74LSxxx IC, you can replace it with a 74**HCT**xxx. This is actually recommended as it will save some power. Other variants might be compatible, but they haven't been tested. Do NOT use 74**HC**xxx.
 * While Commodore used common-mode filters for the EMx components and ferrite beads for the FBx components, we built our prototypes using DSS1NB32A101Q91A everywhere: these filters give a better protection from EMI and RF noise than the ferrites but they used to be more expensive, so Commodore only used them where essential, falling back to ferrites wherever possible. These days there doesn't seem to be any reasonable ferrite that is significantly cheaper, so using filters everywhere is probably the best option.
-* The board is designed to fit into a C64C-style case, which [you can buy new](https://icomp.de/shop-icomp/en/shop/product/c64c-case.html) in a number of different colors: I'd recommend *Retro Black*, of course! Note: no endorsement from/for iComp, this is just a practical matter.
+* The board is designed to fit into a C64C-style case, which [you can buy new](https://icomp.de/shop-icomp/en/shop/product/c64c-case.html) in a number of different colors: I'd recommend *Retro Black*, of course! In this case, it's best to use keyboard mounts made of plastic, because the right one will sit exacly where the optional ESD protection goes (alternatively, just place a bunch of electrical tape to ensure there's no contact). For the left keyboard mount, you will need some washer to help hold it in place, since the board doesn't go that far. For the keyboard, it's best to use one that doesn't have the ferrate bead, as that can possible make contact on the board.
+
+  (Thanks to _Commodorekevin_ for these hints!)
+
+  Note: No endorsement from/for iComp, this is just a practical matter.
 
 ## Errata
 * D12 **MUST** be installed backwards (i.e.: cathode towards the round pad).
