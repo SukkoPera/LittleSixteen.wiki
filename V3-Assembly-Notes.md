@@ -1,8 +1,15 @@
 If you decide to assemble a V3 board, there are a few things you should be aware of, and a few choices you will have to make.
 
+## BOM
+@msuontausta has put together [a nice BOM](https://docs.google.com/spreadsheets/d/1dDgSGAWIuUnK9-j-XhQTBRzt-erFqXx8YhXyfMe616A/edit?gid=379604317#gid=379604317) ([CSV export](https://github.com/user-attachments/files/18291009/LittleSixteen.BOM.-.LittleSixteen.csv)), thanks!
+
+**IMPORTANT: Please make sure to read carefully the General Notes and Errata below!**
+
 ## General Notes
 * Wherever you should use a 74LSxxx IC, you can replace it with a 74**HCT**xxx. This is actually recommended as it will save some power. Other variants might be compatible, but they haven't been tested. Do NOT use 74**HC**xxx.
 * While Commodore used common-mode filters for the EMx components and ferrite beads for the FBx components, we built our prototypes using DSS1NB32A101Q91A everywhere: these filters give a better protection from EMI and RF noise than the ferrites but they used to be more expensive, so Commodore only used them where essential, falling back to ferrites wherever possible. These days there doesn't seem to be any reasonable ferrite that is significantly cheaper, so using filters everywhere is probably the best option.
+
+  **UPDATE 2023**: While we have tested the above configuration, it seems to create problems for many people, where the board just won't start and will just show a black screen. So we now recommend to use ferrite beads for FB38, FB39 and FB40 (suggested P/N: Laird 28L0138-80R-10).
 * The board is designed to fit into a C64C-style case, which [you can buy new](https://icomp.de/shop-icomp/en/shop/product/c64c-case.html) in a number of different colors: I'd recommend *Retro Black*, of course! In this case, it's best to use keyboard mounts made of plastic, because the right one will sit exacly where the optional ESD protection goes (alternatively, just place a bunch of electrical tape to ensure there's no contact). For the left keyboard mount, you will need some washer to help hold it in place, since the board doesn't go that far. For the keyboard, it's best to use one that doesn't have the ferrate bead, as that can possible make contact on the board.
 
   (Thanks to _Commodorekevin_ for these hints!)
