@@ -1,7 +1,7 @@
 If you decide to assemble a V3 board, there are a few things you should be aware of, and a few choices you will have to make.
 
 ## BOM
-@msuontausta has put together [a nice BOM](https://docs.google.com/spreadsheets/d/1dDgSGAWIuUnK9-j-XhQTBRzt-erFqXx8YhXyfMe616A/edit?gid=379604317#gid=379604317) ([CSV export](https://github.com/user-attachments/files/18291009/LittleSixteen.BOM.-.LittleSixteen.csv)), thanks!
+[Mikko Suontausta](https://github.com/msuontausta) has put together [a nice BOM](https://docs.google.com/spreadsheets/d/1dDgSGAWIuUnK9-j-XhQTBRzt-erFqXx8YhXyfMe616A/edit?gid=379604317#gid=379604317) ([CSV export](https://github.com/user-attachments/files/18291009/LittleSixteen.BOM.-.LittleSixteen.csv)), thanks!
 
 **IMPORTANT: Please make sure to read carefully the General Notes and Errata below!**
 
