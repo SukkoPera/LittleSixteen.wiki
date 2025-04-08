@@ -8,7 +8,7 @@
   - DC mode between GND (black) and +5V (red): you must read a steady 5.0-5.2 V. If reading above that, change your power supply.
   - AC mode between +9VAC and -9VAC: you must read 9-12V. Readings above those shouldn't happen, anything below might still work.
 - Now you know your power supply is good, take it out and add LF100.
-- Add all components in the **CLOCK GENERATOR** box.
+- Add all components in the **CLOCK GENERATOR** box (hint: be careful with R3!) OR the discrete oscillator alone (UNTESTED).
 - Connect your power supply, turn SW1 on, take your oscilloscope and check that you have a steady 17.7 MHz signal on TP1 (14.3 MHz for NTSC), at least 4 V peak-to-peak. You can use CT1 to tweak the frequency.
 
 ## Main Assembly
