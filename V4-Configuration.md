@@ -66,7 +66,7 @@ A Cherry MX-based mechanical keyboard is [in the making](https://github.com/Sukk
 
 If you need to tune the brightness of the LED, try different values at R14.
 
-The keyboard circuit requires a MOS 6529 to be installed in the bottom socket at U13, but this can be replaced with a stock 74LS273 in the top socket so that you can reuse your 6529 for the user port. If you go with the 74LS273, also install 1n4148 diodes at D70-77, otherwise leave them empty.
+The keyboard circuit requires a MOS 6529 to be installed in the bottom socket at U13, but this can be replaced with a stock 74HCT273 (or 74LS273) in the top socket so that you can reuse your 6529 for the user port. If you go with the '273, also install 1n4148 diodes at D70-77, otherwise leave them empty.
 
 ## Reset Button
 The replacement of the joystick/power connectors forced the removal the reset button. This is still available on the JP11 pin header though, so that a switch can still be connected and placed somewhere (maybe in the former RF-connector slot), or left hanging through the cartridge slot (Please do NOT drill any holes in your case!). Maybe it could be that could be fit in the top section of a newly-designed 3D-printable side bracket replacement, where there seems to be some space available.
