@@ -62,6 +62,8 @@ The joystick ports can be swapped by closing JP17. This can be done safely while
 ## Keyboard
 The board is designed to accept an original C16 keyboard, C64/VIC20 ones can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
 
+A Cherry MX-based mechanical keyboard is [in the making](https://github.com/SukkoPera/MechBoard16) and will be released soon.
+
 If you need to tune the brightness of the LED, try different values at R14.
 
 The keyboard circuit requires a MOS 6529 to be installed in the bottom socket at U13, but this can be replaced with a stock 74LS273 in the top socket so that you can reuse your 6529 for the user port. If you go with the 74LS273, also install 1n4148 diodes at D70-77, otherwise leave them empty.
