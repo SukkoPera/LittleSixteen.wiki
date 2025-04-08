@@ -1,3 +1,5 @@
+If you want to build a board, you will have to make some decisions:
+
 ## CPU
 ~*[Development Blog Link](https://hackaday.io/project/182543/log/200630-cpu)*~
 
@@ -15,9 +17,13 @@
 **OPERATION WITH A 6510 CPU IS NOT GUARANTEED, DUE TO THE USAGE OF SRAM - PLEASE STICK WITH AN 8501 FOR THE MOMENT** (or equivalent, such as [this](https://www.freepascal.org/~daniel/8501/) or [this](https://github.com/monotech/MOS_CPU_Replacer)).
 
 ## RAM
-The machine has a built-in Hannes-style 256 kB RAM expansion. This is fully compatible with the stock 64 kB Plus/4 configuration.
+The machine has a built-in Hannes-style 512 kB RAM expansion. This is fully compatible with the stock 64 kB Plus/4 configuration.
 
-All RAM is contained in a single SRAM chip that is available on the market. It actually has 512 kB and the machine will be able to fully make use of these in the future, but some details still need to be worked out. A simple reprogramming of U26 shall make it.
+JP4 allows restricting the RAM size to 256 kB: this is actually the recommended setting, as most of the currently-existing software that requires more than 64 kB was somewhat "hardcoded" to that size and will not work correctly with more RAM. No software currently exists, that requires more than 256 kB anyway, so this should be no big deal.
+
+The system is NOT compatible with the so-called "Csory" expansion mechanism.
+
+All RAM is contained in a single SRAM chip that is currently available on the market.
 
 ## ROMs
 *[Development Blog Link](https://hackaday.io/project/182543/log/201592-going-all-in-one)*
