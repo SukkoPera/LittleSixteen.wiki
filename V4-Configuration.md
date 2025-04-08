@@ -82,6 +82,12 @@ If you have an old/odd TV that doesn't display a good video signal, you can leav
 
 JP18 on the back of the board controls the way luma and chroma are mixed to produce the composite video signal. The recommended setting is center + left. If you have problems with that, try the other setting. If you don't need composite video you can also leave this jumper open and that *might* improve the S-Video signal.
 
+If you get black & white video, it might be due to the main oscillator (Y1) frequency being slightly off: the oscillator frequency is divided by 4 by the TED to generate the color subcarrier and if this is not correct the TV/monitor might be unable to decode the color information. I am not too much into these things but apparently NTSC is more sensitive than PAL in this regard. The main oscillator frequency can be tweaked with RV1 and ideally you would take a scope or some frequency meter and carefully calibrate it until it is as close as possible to the ideal value (NTSC: 14.31818 MHz, PAL: 17.734475 MHz). Although that might not be for everyone as you need a scope capable of 50 MHz at the very least.
+
+In order to avoid that, the footprint for a discrete oscillator was introduced: either a DIP-8 or a DIP-14 oscillator can be installed at X1 and it will replace **all** the other components in the *Clock Generator* box, so do not install them if you choose to go this way. ACH-14.31818MHZ-EK by ABRACOM seems to be good for NTSC, while I haven't been able to locate a suitable part for PAL yet. Anyway my dream here is to use a [DFO](https://nfggames.com/forum2/index.php?PHPSESSID=qb4opag03irb1dh6h4eqjruvsh&topic=5744.0) so that we could change between PAL and NTSC at the flip of a switch. More to come...
+
+**IMPORTANT: The discrete oscillator option is currently UNTESTED!**
+
 ## ESD Protection
 *[Development Blog Link](https://hackaday.io/project/182543/log/201593-electricity-in-the-sky-with-diamonds)*
 
@@ -139,15 +145,17 @@ Strictly speaking, for the analog pins to work you should install 1.8 nF caps at
 ## User Port
 The onboard user port is 100% compatible with the Plus/4 user port. The ACIA can be addressed at $fd0x and the 6529 at $fd10.
 
-Just like on a Plus/4, the parallel part of the port is driven through a MOS 6529 installed in the top socket at U22. These days that IC is pretty hard to get hold of, so if you are "transplanting" an original C16 board, you can reuse the 6529 from the keyboard driver, switching that to a 74LS273. Otherwise, an alternative circuit based on a 74LS654 was designed by Daniël Mantione and integrated into the board.
+Just like on a Plus/4, the parallel part of the port is driven through a MOS 6529 installed in the top socket at U22. These days that IC is pretty hard to get hold of, so if you are "transplanting" an original C16 board, you can reuse the 6529 from the keyboard driver, switching that to a 74x273. Otherwise, an alternative circuit based on a 74x654 was designed by Daniël Mantione and integrated into the board.
 
 Depending on what you choose to use:
 - If you use an original MOS 6529: do NOT mount RP4.
-- If you use a 74LS654: mount RP4.
+- If you use a 74x654: mount RP4.
+
+Speaking of the 74x654, we have tested LS, ALS and ACT parts and they all work, like probably others. Unfortunately all of these in the DIP package are not easy to find these days, they have gone out of stock at all the main distributors but apparently they can still be found at Rochester Electronics or on eBay.
 
 There are various ICs that can be used as ACIA (U23):
 - Original MOS 6551 or 8551 will work but are hard to find.
-- The Western Design Center still produces the [W65C51S](https://www.westerndesigncenter.com/wdc/w65c51s-chip.php), which is based on the original MOS design and is fully compatible with it. There is also an -N model but its compatibility is uncertain at this stage.
-- Older similar chips recovered from older equipment, such as the Rockwell R6551(A)P, UMC UM6551(A), etc. can be found on Aliexpress, eBay, etc. easily and cheaply and should be perfectly compatible. Prefer models with an *A* in the part number. I did all my testing with an R6551P, by the way.
+- The Western Design Center still produces the [W65C51S](https://www.westerndesigncenter.com/wdc/w65c51s-chip.php), which is based on the original MOS design and is fully compatible with it. There is also an -N model but it is NOT compatible.
+- Older similar chips recovered from older equipment, such as the Rockwell R6551(A)P, UMC UM6551(A), etc. can be found on Aliexpress, eBay, etc. easily and cheaply and are perfectly compatible. Prefer models with an *A* in the part number. I did all my testing with an R6551P, by the way.
 
 Note that, just like on the original Plus/4, bit 2 of the parallel port is shared with the *Cassette Sense* signal: whenever a button on the Datassette is pressed, bit 2 will be forced low. Hence, if you need to use the parallel port in its full width, press Stop on the Datassette in order to make sure that all buttons are released. In alternative, the JP12 jumper can be opened in order to permanently disconnect the signal, but then you won't be able to use the Datassette from BASIC.
