@@ -16,7 +16,6 @@
 - Install ALL components that are NOT in a box.
 - Install components in the **VIDEO OUTPUT AMPLIFIER** box according to your chosen configuration.
 - Configure JP5/6/7/8 and JP13 according to chosen ROM configuration.
-- Make sure JP12 is closed.
 
   The board should start up to the BASIC screen at this point, showing 60671 bytes free, and most functionalities should be there, including floppy drives BUT NOT the Datassette.
 
@@ -25,11 +24,13 @@
 - Use [siz's RAM testing program](http://siz.hu/external/memory_test.prg) to make sure that 256 or 512 kB are detected according to JP4 and that no errors occur.
 
 ## User Port
-- Add all components in the **USER PORT** box according to your chosen configuration
+- Add all components in the **USER PORT** box according to your chosen configuration.
+- Make sure JP12 is closed.
+- At this point the Datassette should work.
 
 ## SID
-- U21 and U25 should have already been added
-- Add all components in the "SID" box (Again: **BE CAREFUL!**)
+- U21 and U25 should have already been added.
+- Add all components in the **SID** box (Again: **BE CAREFUL!**)
 - Use RV3 to tune the amount of SID sound that gets mixed with the TED sound to your liking.
 - If using an 8580, use RV4 to tune the volume of samples. 
 
