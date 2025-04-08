@@ -12,7 +12,7 @@
 
 ~[Here's another interesting alternative](https://github.com/monotech/MOS_CPU_Replacer), which would fit in the **bottom** socket, as it bears an 8501-compatible pinout.~
 
-**OPERATION WITH A 6510 CPU IS NOT GUARANTEED, DUE TO THE USAGE OF SRAM - PLEASE STICK WITH AN 8501 FOR THE MOMENT.**
+**OPERATION WITH A 6510 CPU IS NOT GUARANTEED, DUE TO THE USAGE OF SRAM - PLEASE STICK WITH AN 8501 FOR THE MOMENT** (or equivalent, such as [this](https://www.freepascal.org/~daniel/8501/) or [this](https://github.com/monotech/MOS_CPU_Replacer)).
 
 ## RAM
 The machine has a built-in Hannes-style 256 kB RAM expansion. This is fully compatible with the stock 64 kB Plus/4 configuration.
