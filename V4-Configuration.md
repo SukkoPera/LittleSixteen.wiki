@@ -23,6 +23,8 @@ JP4 allows restricting the RAM size to 256 kB: this is actually the recommended 
 
 The system is NOT compatible with the so-called "Csory" expansion mechanism.
 
+There is NO way to restrict the machine RAM to 16 kB.
+
 All RAM is contained in a single SRAM chip that is currently available on the market.
 
 ## ROMs
