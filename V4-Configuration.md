@@ -80,6 +80,8 @@ If you want to make your life easier, install a 56R resistor at R84 and a 150R r
 
 If you have an old/odd TV that doesn't display a good video signal, you can leave JP81/82 open and install trim pots at RV1/2 that can be used to adjust the luma and chroma levels. This shouldn't really be needed in most cases and will just introduce a further complication.
 
+JP18 on the back of the board controls the way luma and chroma are mixed to produce the composite video signal. The recommended setting is center + left. If you have problems with that, try the other setting. If you don't need composite video you can also leave this jumper open and that *might* improve the S-Video signal.
+
 ## ESD Protection
 *[Development Blog Link](https://hackaday.io/project/182543/log/201593-electricity-in-the-sky-with-diamonds)*
 
