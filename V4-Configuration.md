@@ -30,7 +30,7 @@ All RAM is contained in a single SRAM chip that is currently available on the ma
 ## ROMs
 *[Development Blog Link](https://hackaday.io/project/182543/log/201592-going-all-in-one)*
 
-* If you plan to install two separate KERNAL (U3) and BASIC (U4) ROMs, do not install U90 (C41, R98 and R99 can be skipped, too) and put a blob of solder on the **left and center pads** of each of JP5/6/7/8. Note that the ROM pinout is directly compatible with W27C512 EEPROMs, just replicate the image as much as necessary to fill the ROM.
+* If you plan to install two separate BASIC (U3) and KERNAL (U4) ROMs, you can skip the installation of U90, C41, R98, R99 and JP13. Put a blob of solder on the **left and center pads** of each of JP5/6/7/8. Note that the ROM pinout is directly compatible with W27C512 and other EEPROMs, just replicate the image as much as necessary to fill the ROM.
 * Alternatively, you can put all ROM images into a single W27C512 EEPROM, which will save a bit of power and allow you to have the Plus/4 Function ROMs in your machine. In this case install a 74LS08 at U90, a 100nF ceramic capacitor at C41, two 10k resistors at R98/R99 and put a blob of solder on the **right and center pads** of each of JP5/6/7/8 and prepare a single EEPROM with the images in the following order:
 
   |#|Range      | Content         |
