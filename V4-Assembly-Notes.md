@@ -22,7 +22,7 @@
 
 ## RAM Expansion
 - Add U6, U25, U28 (needs programming), U29.
-- Use [siz's RAM testing program](http://siz.hu/external/memory_test.prg) to make sure that 256 kB are detected (512 kB in the future) and that no errors occur.
+- Use [siz's RAM testing program](http://siz.hu/external/memory_test.prg) to make sure that 256 or 512 kB are detected according to JP4 and that no errors occur.
 
 ## User Port
 - Add all components in the **USER PORT** box according to your chosen configuration
