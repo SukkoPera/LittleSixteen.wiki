@@ -57,7 +57,7 @@ The DB-9/DE-9 joystick ports have a standard Atari pinout, which is the same one
 
 Sega MegaDrive controllers can be used, too. They expect to be powered from pin 5 though, which is normally unconnected. You can bring power to those pins by closing JP9 for Port 1 and JP10 for Port 2. Be careful though, as other joysticks/mice can short that pin to ground upon the press of a button. R91/92 will protect your power supply in that case but you'd better not rely on them.
 
-The joystick ports can be swapped by closing JP17. This can be done while the machine is running.
+The joystick ports can be swapped by closing JP17. This can be done safely while the machine is running.
 
 ## Keyboard
 The board is designed to accept an original C16 keyboard, C64/VIC20 ones can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
