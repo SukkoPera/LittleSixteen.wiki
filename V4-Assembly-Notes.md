@@ -31,7 +31,7 @@
 
 ## User Port
 - Add all components in the **USER PORT** box according to your chosen configuration.
-- Make sure JP12 is closed.
+- Make sure JP12 is in the **UP** position.
 - At this point the Datassette should work.
 
 ## SID
