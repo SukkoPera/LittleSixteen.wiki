@@ -9,7 +9,7 @@
   - AC mode between +9VAC and -9VAC: you must read 9-12V. Readings above those shouldn't happen, anything below might still work.
 - Now you know your power supply is good, take it out and add LF100.
 - Add all components in the **CLOCK GENERATOR** box (hint: be careful with R3!) OR the discrete oscillator alone (UNTESTED).
-- Connect your power supply, turn SW1 on, take your oscilloscope and check that you have a steady 17.7 MHz signal on TP1 (14.3 MHz for NTSC), at least 4 V peak-to-peak. If you went with the whole clock circuit, you can use CT1 to tweak the frequency.
+- Connect your power supply, turn SW1 on, take your 50MHz-or-better oscilloscope and check that you have a steady 17.734475 MHz signal on TP1 (14.31818 MHz for NTSC), at least 4 V peak-to-peak. If you went with the whole clock circuit, you can use CT1 to tweak the frequency in order to get as close as possible. While not recommended, if you don't have a good scope, do this later, when you have a video signal, and turn CT1 until you get color on your screen.
 
 ## Main Assembly
 - Install U1, U2, U3/U4/U90 (according to chosen ROMs configuration), U5, U9, U10, U12, U13, U14, U15, U17, U18, U19 (needs programming), U26 (needs programming), U30.
