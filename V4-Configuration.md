@@ -73,7 +73,7 @@ The joystick ports can be swapped by closing JP17. This can be done safely while
 ## Keyboard
 The board is designed to accept an original C16 keyboard, C64/VIC20 ones can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
 
-A Cherry MX-based mechanical keyboard is [in the making](https://github.com/SukkoPera/MechBoard16) and will be released soon.
+A Cherry MX-based mechanical keyboard is [in the making](https://github.com/SukkoPera/MechBoard16) and will be released soon. This keyboard will require power for its advanced features but there is no pin providing power on the original keyboard connector. JP1 was introduced to amend this: when closed, it will provide +5V to pin 5, which is normally unused.
 
 If you need to tune the brightness of the LED, try different values at R14.
 
