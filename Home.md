@@ -9,3 +9,5 @@ Welcome to the LittleSixteen wiki!
 [![IMAGE_ALT](https://img.youtube.com/vi/2K08vw-Ak_I/0.jpg)](https://www.youtube.com/watch?v=2K08vw-Ak_I)
 
 [![IMAGE_ALT](https://img.youtube.com/vi/FXcDRG-hUAk/0.jpg)](https://www.youtube.com/watch?v=FXcDRG-hUAk)
+
+[![IMAGE_ALT](https://img.youtube.com/vi/beXW1lJa2zI/0.jpg)](https://www.youtube.com/watch?v=beXW1lJa2zI)
