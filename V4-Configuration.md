@@ -70,6 +70,15 @@ The joystick ports can be swapped by closing JP17. This can be done safely while
 
 **NOTE: The joystick swapper is broken in all V4 pre-releases and the fire button might not work correctly if it is enabled (nothing too bad, they will just not work reliably). Unfortunately there is no easy way to fix it, so please leave it disabled unless you are using V4 final (or >= rc17).**
 
+## Floppy Drive Port (IEC Serial)
+JP3 controls which reset signal is brought to IEC connector. There are some differences in the handling of the RESET signal between the C16 and Plus/4, in particular:
+- The C16 brings the direct signal to the Expansion port and a copy of the signal to the Floppy Drive/IEC Serial port.
+- The Plus/4 brings a copy of the signal everywhere, including the User Port.
+
+The above means that while the computers can reset external devices, external devices cannot reset the computer, so those "Serial reset dongles" will not work. While this is generally not a problem since the computers have an integrated reset button, I preferred to follow the C16 approach: the direct signal goes to the Expansion port, but with JP3 you can decide what goes to the Floppy Drive Port: center + right is the original signal, center + left is the copy.
+
+TL;DR: Set JP3 to center + right.
+
 ## Keyboard
 The board is designed to accept an original C16 keyboard, C64/VIC20 ones can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
 
@@ -163,4 +172,4 @@ There are various ICs that can be used as ACIA (U23):
 - The Western Design Center still produces the [W65C51S](https://www.westerndesigncenter.com/wdc/w65c51s-chip.php), which is based on the original MOS design and is fully compatible with it. There is also an -N model but it is NOT compatible.
 - Older similar chips recovered from older equipment, such as the Rockwell R6551(A)P, UMC UM6551(A), etc. can be found on Aliexpress, eBay, etc. easily and cheaply and are perfectly compatible. Prefer models with an *A* in the part number, even though I did all my testing with an R6551P and found no issues.
 
-JP12 replicates J8/J9 of the original Plus/4, i.e.: it controls whether the *Cassette Sense* signal is read through the User Port (UP) or through P7 of the built-in CPU port (CPU). This should normally be set to UP unless you know what you are doing and you feel like experimenting. Although, note that this will make bit 2 of the parallel port shared with the *Cassette Sense* signal, just like on the original Plus/4: whenever a button on the Datassette is pressed, bit 2 will be forced low. Hence, if you need to use the parallel port in its full width, press Stop on the Datassette in order to make sure that all buttons are released. In alternative, if you don't need the Datassette, the JP12 jumper can just be left open in order to permanently disconnect the signal.
+JP12 replicates J8/J9 of the original Plus/4, i.e.: it controls whether the *Cassette Sense* signal is read through the User Port (UP) or through P7 of the built-in CPU port (CPU). This should normally be set to *UP* unless you know what you are doing and you feel like experimenting. Although, note that this will make bit 2 of the parallel port shared with the *Cassette Sense* signal, just like on the original Plus/4: whenever a button on the Datassette is pressed, bit 2 will be forced low. Hence, if you need to use the parallel port in its full width, press Stop on the Datassette in order to make sure that all buttons are released. In alternative, if you don't need the Datassette, the JP12 jumper can just be left open in order to permanently disconnect the signal.
