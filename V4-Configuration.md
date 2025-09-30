@@ -12,8 +12,6 @@ If you want to build a board, you will have to make some decisions:
 
   ~I think these drawbacks are acceptable, as most fastloaders won't work anyway when using an SD2IEC which is what most people do these days, I guess, while the loss of tape control isn't much of an issue in itself. Make sure to send a small donation to Andy if you go this way.~
 
-~[Here's another interesting alternative](https://github.com/monotech/MOS_CPU_Replacer), which would fit in the **bottom** socket, as it bears an 8501-compatible pinout.~
-
 **OPERATION WITH A 6510 CPU IS NOT GUARANTEED, DUE TO THE USAGE OF SRAM - PLEASE STICK WITH AN 8501 FOR THE MOMENT**. If you don't have an original 8501, don't panic, just use [this](https://www.freepascal.org/~daniel/8501/) or [this](https://github.com/monotech/MOS_CPU_Replacer).
 
 ## CLOCK
