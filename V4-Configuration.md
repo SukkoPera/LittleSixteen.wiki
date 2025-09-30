@@ -32,7 +32,7 @@ The system is NOT compatible with the so-called "Csory" expansion mechanism.
 
 There is NO way to restrict the machine RAM to 16 kB. If you find any software that doesn't work with 64 kB, please report it on [Plus/4 World](https://plus4world.powweb.com/forum) and hopefully someone will fix it.
 
-All RAM is contained in a single SRAM chip that is currently available on the market.
+All RAM is contained in a single SRAM chip that is currently available on the market: both AS6C4008-55PCN and -55PIN work fine.
 
 ## ROMs
 *[Development Blog Link](https://hackaday.io/project/182543/log/201592-going-all-in-one)*
@@ -55,7 +55,7 @@ The original MOS 251641 PLA can no longer be used.
 PLA functions are now performed by 3 different chips: U19, U26 and U28:
 - U19 is a modified version of [Daniël Mantione's PLA16V8 project](https://www.freepascal.org/~~daniel/c16pla/), which does NOT produce the /CS (Chip Select) signal for the user port and instead produces /CS signals for the onboard SID & 3<sup>rd</sup> joystick port.
 - U26 generates the high RAM address bits (A16/17/18), depending on the contents of the $FD16 register, implementing the Hannes expansion logic, and also generates the /CS signals for the joystick buffers.
-- U28 generates the control signals for the Hannes RAM Expansion register at $FD16 and control signals for the User Port MOS 6529 (or replacement).
+- U28 generates the control signals for the Hannes RAM Expansion register at $fd16 and control signals for the User Port MOS 6529 (or replacement).
 
 ## Joystick Ports
 *[Development Blog Link](https://hackaday.io/project/182543/log/200451-my-joysticks)*
@@ -66,7 +66,7 @@ Sega MegaDrive controllers can be used, too. They expect to be powered from pin 
 
 The joystick ports can be swapped by closing JP17. This can be done safely while the machine is running.
 
-**NOTE: The joystick swapper is broken in all V4 pre-releases and the fire button might not work correctly. Unfortunately there is no easy hack to fix it, so please leave it disabled unless you are using V4 final (or >= rc17).**
+**NOTE: The joystick swapper is broken in all V4 pre-releases and the fire button might not work correctly if it is enabled (nothing too bad, they will just not work reliably). Unfortunately there is no easy way to fix it, so please leave it disabled unless you are using V4 final (or >= rc17).**
 
 ## Keyboard
 The board is designed to accept an original C16 keyboard, C64/VIC20 ones can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
@@ -87,7 +87,7 @@ The RF modulator was removed and replaced with a [circuit](https://github.com/mb
 
 If you want to make your life easier, install a 56R resistor at R84 and a 150R resistor at R87, do not install RV1 nor RV2 and short JP81 and JP82 on the back of the board.
 
-If you have an old/odd TV that doesn't display a good video signal, you can leave JP81/82 open and install trim pots at RV1/2 that can be used to adjust the luma and chroma levels. This shouldn't really be needed in most cases and will just introduce a further complication.
+If you have an old/odd TV that doesn't display a good video signal, you can leave JP81/82 open and install trim pots at RV1/2 that can be used to adjust the luma and chroma levels. **This shouldn't really be needed in most cases and will just introduce a further complication.**
 
 JP18 on the back of the board controls the way luma and chroma are mixed to produce the composite video signal. The recommended setting is center + left. If you have problems with that, try the other setting. If you don't need composite video you can also leave this jumper open and that *might* improve the S-Video signal.
 
@@ -159,6 +159,6 @@ Speaking of the 74x654, we have tested LS, ALS and ACT parts and they all work, 
 There are various ICs that can be used as ACIA (U23):
 - Original MOS 6551 or 8551 will work but are hard to find.
 - The Western Design Center still produces the [W65C51S](https://www.westerndesigncenter.com/wdc/w65c51s-chip.php), which is based on the original MOS design and is fully compatible with it. There is also an -N model but it is NOT compatible.
-- Older similar chips recovered from older equipment, such as the Rockwell R6551(A)P, UMC UM6551(A), etc. can be found on Aliexpress, eBay, etc. easily and cheaply and are perfectly compatible. Prefer models with an *A* in the part number. I did all my testing with an R6551P, by the way.
+- Older similar chips recovered from older equipment, such as the Rockwell R6551(A)P, UMC UM6551(A), etc. can be found on Aliexpress, eBay, etc. easily and cheaply and are perfectly compatible. Prefer models with an *A* in the part number, even though I did all my testing with an R6551P and found no issues.
 
-Note that, just like on the original Plus/4, bit 2 of the parallel port is shared with the *Cassette Sense* signal: whenever a button on the Datassette is pressed, bit 2 will be forced low. Hence, if you need to use the parallel port in its full width, press Stop on the Datassette in order to make sure that all buttons are released. In alternative, the JP12 jumper can be opened in order to permanently disconnect the signal, but then you won't be able to use the Datassette from BASIC.
+JP12 replicates J8/J9 of the original Plus/4, i.e.: it controls whether the *Cassette Sense* signal is read through the User Port (UP) or through P7 of the built-in CPU port (CPU). This should normally be set to UP unless you know what you are doing and you feel like experimenting. Although, note that this will make bit 2 of the parallel port shared with the *Cassette Sense* signal, just like on the original Plus/4: whenever a button on the Datassette is pressed, bit 2 will be forced low. Hence, if you need to use the parallel port in its full width, press Stop on the Datassette in order to make sure that all buttons are released. In alternative, if you don't need the Datassette, the JP12 jumper can just be left open in order to permanently disconnect the signal.
