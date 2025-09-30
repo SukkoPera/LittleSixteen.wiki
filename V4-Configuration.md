@@ -75,7 +75,7 @@ JP3 controls which reset signal is brought to IEC connector. There are some diff
 - The C16 brings the direct signal to the Expansion port and a copy of the signal to the Floppy Drive/IEC Serial port.
 - The Plus/4 brings a copy of the signal everywhere, including the User Port.
 
-The above means that while the computers can reset external devices, external devices cannot reset the computer, so those "Serial reset dongles" will not work. While this is generally not a problem since the computers have an integrated reset button, I preferred to follow the C16 approach: the direct signal goes to the Expansion port, but with JP3 you can decide what goes to the Floppy Drive Port: center + right is the original signal, center + left is the copy.
+The above means that while the computers can reset external devices, external devices cannot reset the computer (except for anything connected to the Expansion port on the C16), so those "Serial reset dongles" will not work. While this is generally not a problem since the computers have an integrated reset button, I preferred to follow the C16 approach: the direct signal goes to the Expansion port, but with JP3 you can decide what goes to the Floppy Drive Port: center + right is the original signal, center + left is the copy.
 
 TL;DR: Set JP3 to center + right.
 
