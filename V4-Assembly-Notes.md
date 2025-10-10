@@ -9,7 +9,7 @@
   - AC mode between +9VAC and -9VAC: you must read 9-12V. Readings above those shouldn't happen, anything below might still work.
 - Now you know your power supply is good, take it out and add LF100.
   ![20240223_231143](https://github.com/user-attachments/assets/1a4687d9-290c-4a14-94b1-2c0889e0b06a)
-- Add all components in the **CLOCK GENERATOR** box (hint: be careful with R3!) OR the discrete oscillator alone (UNTESTED).
+- Add all components in the **CLOCK GENERATOR** box (hint: be careful with R3!) OR the discrete oscillator alone.
 - Connect your power supply, turn SW1 on, take your 50MHz-or-better oscilloscope and check that you have a steady 17.734475 MHz signal on TP1 (14.31818 MHz for NTSC, center pin of Q2 is also a good test point if you want to clip your probe), at least 4 V peak-to-peak. If you went with the whole clock circuit, you can use CT1 to tweak the frequency in order to get as close as possible. While not recommended, if you don't have a good scope, do this later, when you have a video signal, and turn CT1 until you get color on your screen.
 
    *(Note the following picture was taken before X1 was introduced)*
