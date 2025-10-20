@@ -1,7 +1,7 @@
 The official BOMs (available on each Release page) contain top-notch components that will allow you to build your computer with the best quality possible.
 
 Although, these liteally come at a cost, so here are a few tips on how to build a cheaper board:
-1. AliExpress is your friend: get all the "stupid" components there: resistors, diodes, _ceramic_ caps, sockets, the power switch, DIN and DB-9 connectors, the fuse holder, pin headers and jumper caps.
+1. AliExpress is your friend: get all the "stupid" components there: resistors, diodes, _ceramic_ caps, sockets, the power switch, DIN and DB-9 connectors, the fuse holder, pin headers and jumper caps. Take advantage of that _Choice_ offer they have, buy stuff in batches and get free shipping (at least to the EU).
 2. What you DON'T want to get from AliExpress is _electrolytic_ caps and all of the ICs. The latter is because you need to use LS or HCT logic for the build, and 99% of what you get from there is relabeled HC components. These have different voltage thresholds and will not work correctly. Get the chips from Mouser, Digikey or another reputable supplier. I also recommend getting the ferrite, EMI filters, BJTs, voltage regulator and quartz from them.
 3. Don't bother locating a 48-pin socket for the TED, just use two 24-pin side by side. Place both before soldering.
 4. Consider replacing the resistor networks with normal resistors. You will have plenty and it only takes a little extra effort. Just make sure to follow the correct layout: for _bussed_ networks you must place a resistor into every pin hole starting from 2, then you solder all of the other ends together and solder this common end into pin hole 1. For _isolated_ networks, just place a resistor into every couple of adjacent holes.
