@@ -1,6 +1,6 @@
 The official BOMs (available on each Release page) contain top-notch components that will allow you to build your computer with the best quality possible.
 
-Although, this comes at a cost, so here are a few tips on how to build a cheaper board:
+Although, these liteally come at a cost, so here are a few tips on how to build a cheaper board:
 1. AliExpress is your friend: get all the "stupid" components there: resistors, diodes, _ceramic_ caps, sockets, the power switch, DIN and DB-9 connectors, the fuse holder, pin headers and jumper caps.
 2. What you DON'T want to get from AliExpress is _electrolytic_ caps and all of the ICs. The latter is because you need to use LS or HCT logic for the build, and 99% of what you get from there is relabeled HC components. These have different voltage thresholds and will not work correctly. Get the chips from Mouser, Digikey or another reputable supplier. I also recommend getting the ferrite, EMI filters, BJTs, voltage regulator and quartz from them.
 3. Don't bother locating a 48-pin socket for the TED, just use two 24-pin side by side. Place both before soldering.
@@ -9,3 +9,5 @@ Although, this comes at a cost, so here are a few tips on how to build a cheaper
 6. It makes sense to use round-pin sockets for the CPU and TED if you plan to use a CPU replacement and/or an FPGATED: those will most likely have round pins, so...
 7. Speaking of the CPU: don't bother hunting down an original 8501, there's no longer any reason to do it. [Daniel Mantione's 6502-based replacement](https://www.freepascal.org/~daniel/8501/) works perfectly and is pretty cheap, even more so if you buy the kit and build it yourself.
 8. FPGATED is not necessarily cheaper than a real TED. It works very well and it will be the way forward, but feel free to get whatever is cheaper.
+
+The above is just my opinion. You might agree or not, I don't care. Please don't bother me about these things.
