@@ -8,3 +8,25 @@ So now you have your shiny new LittleSixteen working but you would like to do mo
 - The above only emulates a 1541 drive (and not even fully). On the 264 series we had the somewhat faster 1551, which can be emulated with [ytmytm's TCBM2SD](https://github.com/ytmytm/plus4-tcbm2sd).
 - For loading software directly from ROMs, you can use my [OpenC16Cart](https://github.com/SukkoPera/OpenC16Cart).
 - If you need more storage, you can use [Marko Šolajić's c264-magic-cart](https://github.com/msolajic/c264-magic-cart).
+- If you prefer having the original Datassette experience, just use of the many Tapuino variants. Again, you no longer need a dedicated version, so you can use [this one](https://oshwlab.com/wagiminator/c64-tapuino-smd), for instance.
+- The above stores TAP files on an SD card. If you prefer using real audio files, you can try [MP32C64](https://github.com/SukkoPera/MP32C64).
+- Another similar alternative is [DatassetteAudioAdapter](https://github.com/SukkoPera/DatassetteAudioAdapter).
+- You can get pretty much ALL of the existing 264-series software from [Plus4World's Archives](https://plus4world.powweb.com/sl/100).
+
+## Audio
+Tired of TED's sound? Plenty of options!
+- If you have a L16 V3 or earlier, you can add a SID chip with a [ReSeed board](https://github.com/SukkoPera/ReSeed). This is built-in into V4 and later.
+- Want something like the SFX Sound Expander for the C64? The get a [SoundX](https://github.com/SukkoPera/SoundX). This also gives you a real MIDI I/O interface!
+
+TBD: DigiMoooZ, DigiBlaster.
+
+## Joystick & Controllers
+- Wanna make a party game? Get up to 8 extra joystick ports with [xxx](xxx).
+- If you would prefer less joysticks but with more buttons, [xxx](xxx) allows you to connect up 4 extra ones with 2 buttons each.
+- Want even more buttons? Use 2 SNES controllers through [NessieSoup](https://github.com/SukkoPera/NessieSoup).
+
+## Misc
+- Need several I/O ports? With [Plus4i8255](https://github.com/SukkoPera/Plus4i8255) and an old Intel 8255 chip you get 3.
+- What about an I2C interface? Get [Plus42Wire](https://github.com/SukkoPera/Plus42Wire)!
+- Still using L16 V3 or earlier and want a User port? Try [16UP](https://github.com/SukkoPera/16up)!
+TBD: PlusVIA
