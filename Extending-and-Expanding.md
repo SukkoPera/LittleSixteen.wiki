@@ -16,17 +16,32 @@ So now you have your shiny new LittleSixteen working but you would like to do mo
 ## Audio
 Tired of TED's sound? Plenty of options!
 - If you have a L16 V3 or earlier, you can add a SID chip with a [ReSeed board](https://github.com/SukkoPera/ReSeed). This is built-in into V4 and later.
-- Want something like the SFX Sound Expander for the C64? The get a [SoundX](https://github.com/SukkoPera/SoundX). This also gives you a real MIDI I/O interface!
+- Want something like the SFX Sound Expander for the C64? Then get a [SoundX](https://github.com/SukkoPera/SoundX). This also gives you a real MIDI I/O interface!
+- Would an 8-bit DAC bring you happiness? You're lucky then, as [ReVox](https://github.com/SukkoPera/ReVox) is just a click away!
 
-TBD: DigiMoooZ, DigiBlaster.
+TBD: DigiMoooZ, ReBlast.
+
+## Memory
+These only apply to V3 and earlier, since V4 already has 512 kB onboard.
+- What about 256 kB? Get a [Hannes256](https://github.com/SukkoPera/Hannes256).
+- Want even more? [Hannes512](https://github.com/SukkoPera/Hannes512) will give you 512 kB!
+- Still using V2 and are stuck with 16 kB? [Fixteen](https://github.com/SukkoPera/Fixteen) will get you to 64 kB at least!
+
+## ROM
+- [OpenRomSwitcher](https://github.com/SukkoPera/OpenRomSwitcher) might help you using modern large (E)EPROMs for KERNAL or BASIC on V3 and earlier.
 
 ## Joystick & Controllers
-- Wanna make a party game? Get up to 8 extra joystick ports with [xxx](xxx).
-- If you would prefer less joysticks but with more buttons, [xxx](xxx) allows you to connect up 4 extra ones with 2 buttons each.
+- Wanna make a party game? Get up to 8 extra joystick ports with [WheelOfJoy](https://github.com/SukkoPera/WheelOfJoy).
+- If you would prefer less joysticks but with more buttons, [WheelOfJoyMini](https://github.com/SukkoPera/WheelOfJoyMini) allows you to connect up 4 extra ones with 2 buttons each.
 - Want even more buttons? Use 2 SNES controllers through [NessieSoup](https://github.com/SukkoPera/NessieSoup).
 
-## Misc
+## I/O
+- Fancy a full-fledged RS-232 port? Stop daydreaming and get [Plus4Serial](https://github.com/SukkoPera/Plus4Serial).
+- What about a PC-style parallel port? [Plus4Parallel](https://github.com/SukkoPera/Plus4Parallel) is there to help.
 - Need several I/O ports? With [Plus4i8255](https://github.com/SukkoPera/Plus4i8255) and an old Intel 8255 chip you get 3.
 - What about an I2C interface? Get [Plus42Wire](https://github.com/SukkoPera/Plus42Wire)!
 - Still using L16 V3 or earlier and want a User port? Try [16UP](https://github.com/SukkoPera/16up)!
-TBD: PlusVIA
+
+## Misc
+- Wanna make your own custom expansion board? [Proto264](https://github.com/SukkoPera/Proto264) might help get you started.
+TBD: PlusVIA, MultiExpander
