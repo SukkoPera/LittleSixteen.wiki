@@ -80,9 +80,9 @@ The above means that while the computers can reset external devices, external de
 TL;DR: Set JP3 to center + right.
 
 ## Keyboard
-The board is designed to accept an original C16 keyboard, C64/VIC20 ones can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
+The board is designed to accept an original C16 keyboard, C64/VIC20 ones are not recommended but they can also work to a certain extent, please see [this issue](https://github.com/SukkoPera/LittleSixteen/issues/9).
 
-A Cherry MX-based mechanical keyboard is [in the making](https://github.com/SukkoPera/MechBoard16) and will be released soon. This keyboard will require power for its advanced features but there is no pin providing power on the original keyboard connector. JP1 was introduced to amend this: when closed, it will provide +5V to pin 5, which is normally unused.
+A Cherry MX-based mechanical keyboard is also [available](https://github.com/SukkoPera/MechBoard16). This keyboard requires power for its advanced features but there is no pin providing power on the original keyboard connector. JP1 was introduced to amend this: when closed, it will provide +5V to pin 5, which is normally unused.
 
 If you need to tune the brightness of the LED, try different values at R14.
 
