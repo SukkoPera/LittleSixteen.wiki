@@ -4,7 +4,7 @@ If you don't have a spare case, [Retrofuzion is making new Breadbins in various 
 
 (Note: The above are not sponsors, info is provided just for a practical matter.)
 
-Whatever case you choose, there are a few things you should pay attention to:
+Whatever case you choose, there are a few details you should pay attention to.
 
 ## Both Cases
 - Before soldering the power switch, put the board in the case and make sure it can move freely. You will probably have to solder the switch at a very slight angle in order to achieve this.
