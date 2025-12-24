@@ -11,6 +11,7 @@ If you decide to assemble a V3 board, there are a few things you should be aware
 
   **UPDATE 2023**: While we have tested the above configuration, it seems to create problems for many people, where the board just won't start and will just show a black screen. So we now recommend to use ferrite beads for FB38, FB39 and FB40 (suggested P/N: Laird 28L0138-80R-10).
 * The board is designed to fit into a C64C-style case, which [you can buy new](https://icomp.de/shop-icomp/en/shop/product/c64c-case.html) in a number of different colors: I'd recommend *Retro Black*, of course! In this case, it's best to use keyboard mounts made of plastic, because the right one will sit exacly where the optional ESD protection goes (alternatively, just place a bunch of electrical tape to ensure there's no contact). For the left keyboard mount, you will need some washer to help hold it in place, since the board doesn't go that far. For the keyboard, it's best to use one that doesn't have the ferrate bead, as that can possible make contact on the board.
+  (Make sure to have a look at [[this|Installing the Board in a Case]], even though it was written for V4.)
 
   (Thanks to _Commodorekevin_ for these hints!)
 
