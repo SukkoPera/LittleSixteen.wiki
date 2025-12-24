@@ -145,9 +145,12 @@ A 6581 or 8580 SID chip can be installed at U24 and will work just as if [an ext
 - JP14 = Mount normally and close
 - RV4 = 1M
 
+### Jumpers
+- Don't forget to solder both JP15 and JP16 on the bottom of the board to center + left (towards the joystick ports, not towards the other edge).
+
 ### Volume
 - Use RV3 to tune the amount of SID sound that gets mixed with the TED sound to your liking.
-- If using an 8580, use RV4 to tune the volume of samples. 
+- If using an 8580, use RV4 to tune the volume of samples.
 
 ## 3<sup>rd</sup> Joystick Port
 If a SID chip is installed, a 3<sup>rd</sup> joystick port con be connected to CN14 by wiring a male DB9 port to a female IDC connector using a 9/10-wire cable. This is compatible with the joystick port available on SID cards and will support analog joysticks, paddles and the Commodore 1351 mouse. 
