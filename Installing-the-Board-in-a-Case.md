@@ -24,6 +24,8 @@ Whatever case you choose, there are a few details you should pay attention to.
 
   <img width="541" height="718" alt="image" src="https://github.com/user-attachments/assets/ca4ebcae-0680-48b1-ab46-dda862cd031d" />
 
+  Also take care not to tighten the corresponding screw too much, as the mount will be sitting on the ESD protection diode.
+
 - You might need to add some thickness under the right mount, in order to make the board sit flush. I used a couple of spare washers from the Mechboard16 assembly:
 
   <img width="954" height="718" alt="image" src="https://github.com/user-attachments/assets/c62a3988-990d-47b1-b95e-75c6795deedb" />
