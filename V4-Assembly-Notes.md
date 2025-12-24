@@ -1,6 +1,9 @@
 ## Prerequisites
 - Read the [[V4 Configuration]] page, make sure you understand it and make your choices.
 
+## Errata
+- The dot on U93 is positioned incorrectly, it actually marks pin 4. So the correct orientation is the OPPOSITE of U94/95.
+
 ## First Steps
 - If you decided for real ESD filters, install U91-U95, it's much easier if you do it first thing.
 - Add CN8, C100, C103, F100 (with 1.5A fuse), SW1, C101, C102, C104, C105, C106, C107, C109, R96.
