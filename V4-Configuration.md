@@ -129,6 +129,8 @@ For the power switch, there are a number of parts you can use:
 ## SID
 A 6581 or 8580 SID chip can be installed at U24 and will work just as if [an external SID card](https://github.com/SukkoPera/ReSeed) was plugged into the machine.
 
+Don't forget to solder both JP15 and JP16 on the bottom of the board to center + left (towards the joystick ports, not towards the other edge).
+
 **IMPORTANT:** Some components depend upon the model of the SID chip:
 
 ### MOS 6581
@@ -144,9 +146,6 @@ A 6581 or 8580 SID chip can be installed at U24 and will work just as if [an ext
 - **U7 = L7809: CAREFUL!**
 - JP14 = Mount normally and close
 - RV4 = 1M
-
-### Jumpers
-- Don't forget to solder both JP15 and JP16 on the bottom of the board to center + left (towards the joystick ports, not towards the other edge).
 
 ### Volume
 - Use RV3 to tune the amount of SID sound that gets mixed with the TED sound to your liking.
