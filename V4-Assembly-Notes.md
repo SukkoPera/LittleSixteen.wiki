@@ -2,7 +2,7 @@
 - Read the [[V4 Configuration]] page, make sure you understand it and make your choices.
 
 ## Errata
-- If you open the KiCad project, the dot on U93 is positioned incorrectly, it actually marks pin 4. This is correct on the gerbers, don't ask me how this is possible. In any case, the correct orientation is the OPPOSITE of U94/95.
+- If you open the KiCad project, the dot on U93 is positioned incorrectly, it actually marks pin 4. This problem does NOT affect the released gerber files, don't ask me how this is possible. In any case, the correct orientation is the OPPOSITE of U94/95.
 
 ## First Steps
 - If you decided for real ESD filters, install U91-U95, it's much easier if you do it first thing.
