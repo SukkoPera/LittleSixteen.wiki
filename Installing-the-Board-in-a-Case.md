@@ -7,13 +7,15 @@ If you don't have a spare case, [Retrofuzion is making new Breadbins in various 
 Whatever case you choose, there are a few things you should pay attention to:
 
 ## Both Cases
+- Before soldering the power switch, put the board in the case and make sure it can move freely. You will probably have to solder the switch at a very slight angle in order to achieve this.
 - The hex screws holding the metal plate to the plastic part of the joystick connectors must be removed and replaced with flat screws or some kind of glue:
   <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/d11b6d26-57ef-4724-b3b9-e4aeac390113" />
 
 ## Breadbin
 <img width="954" height="718" alt="image" src="https://github.com/user-attachments/assets/489d1f3f-7b06-429c-97ae-7832faf6b001" />
 
-- When you tighten the rightmost screw, take care not to knock off the ESD protection diodes:
+- The screw posts seem to be all a bit out of place. I don't know if this is an issue with an original C64 board too, but since all the screw holes line up extremely well with the posts on the iComp case, I think this is an issue with the Retrofuzion case. Anyway, it's easy to install the screws at angle and tighten them appropriately.
+- When you tighten the rightmost screw holding the side bracket, take care not to knock off the ESD protection diodes:
 
    <img width="354" height="600" alt="image" src="https://github.com/user-attachments/assets/247cf0e7-11b6-42ec-a390-545814db925a" />
 
@@ -27,3 +29,8 @@ Whatever case you choose, there are a few things you should pay attention to:
   <img width="954" height="718" alt="image" src="https://github.com/user-attachments/assets/c62a3988-990d-47b1-b95e-75c6795deedb" />
 
 - The top right screw hole does not line up very well with the corresponding post. Sorry for that, this will be fixed at some point.
+
+  <img width="1250" height="1250" alt="image" src="https://github.com/user-attachments/assets/3ff99b19-6508-4d04-a6d7-48926ca55997" />
+
+
+(_Thanks to Commodorekevin and manfred.moser._)
