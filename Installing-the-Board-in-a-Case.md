@@ -30,7 +30,7 @@ Whatever case you choose, there are a few things you should pay attention to:
 
 - The top right screw hole does not line up very well with the corresponding post. Sorry for that, this will be fixed at some point.
 
-  <img width="1250" height="1250" alt="image" src="https://github.com/user-attachments/assets/3ff99b19-6508-4d04-a6d7-48926ca55997" />
+  <img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/3ff99b19-6508-4d04-a6d7-48926ca55997" />
 
 
 (_Thanks to Commodorekevin and manfred.moser._)
